@@ -1,7 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
 <!DOCTYPE bookstore SYSTEM "bookstore.dtd">
-
 <bookstore xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
            xsi:noNamespaceSchemaLocation="bookstore.xsd">
 
@@ -46,5 +44,4 @@
         <price>15.99</price>
         <year>2019</year>
     </book>
-
 </bookstore>

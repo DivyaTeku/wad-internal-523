@@ -25,7 +25,6 @@ fetch('bookstore.xml')
         let price = books[i].getElementsByTagName("price")[0].textContent;
         let year = books[i].getElementsByTagName("year")[0].textContent;
         let category = books[i].getAttribute("category");
-
         output += `
             <div class="book">
                 <h3>${title}</h3>
