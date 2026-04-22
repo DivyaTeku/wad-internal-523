@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE bookstore SYSTEM "bookstore.dtd">
+
+<bookstore xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="bookstore.xsd">
+
+    <book category="fiction">
+        <title lang="en">Harry Potter</title>
+        <author>J.K. Rowling</author>
+        <price>10.99</price>
+        <year>2002</year>
+    </book>
+
+    <book category="fiction">
+        <title lang="en">Percy Jackson</title>
+        <author>Rick Riordan</author>
+        <price>39.95</price>
+        <year>2003</year>
+    </book>
+
+    <book category="technology">
+        <title lang="en">Python Programming</title>
+        <author>Programming Mentor</author>
+        <price>40.90</price>
+        <year>2007</year>
+    </book>
+
+    <book category="non-fiction">
+        <title lang="en">Ikigai</title>
+        <author>Héctor García</author>
+        <price>24.99</price>
+        <year>2011</year>
+    </book>
+
+    <book category="technology">
+        <title lang="en">Data Structures</title>
+        <author>P.V. Brindha</author>
+        <price>32.00</price>
+        <year>2009</year>
+    </book>
+
+    <book category="cooking">
+        <title lang="en">Desserts Cookbook</title>
+        <author>Rosie Lee</author>
+        <price>15.99</price>
+        <year>2019</year>
+    </book>
+
+</bookstore>

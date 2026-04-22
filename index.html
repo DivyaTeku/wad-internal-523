@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bookstore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>My Bookstore</h1>
+<div id="books">Loading books...</div>
+<script>
+fetch('bookstore.xml')
+.then(response => {
+    if (!response.ok) {
+        throw new Error("Failed to load XML");
+    }
+    return response.text();
+})
+.then(str => new window.DOMParser().parseFromString(str, "text/xml"))
+.then(data => {
+    let books = data.getElementsByTagName("book");
+    let output = "";
+    for (let i = 0; i < books.length; i++) {
+        let title = books[i].getElementsByTagName("title")[0].textContent;
+        let author = books[i].getElementsByTagName("author")[0].textContent;
+        let price = books[i].getElementsByTagName("price")[0].textContent;
+        let year = books[i].getElementsByTagName("year")[0].textContent;
+        let category = books[i].getAttribute("category");
+
+        output += `
+            <div class="book">
+                <h3>${title}</h3>
+                <p><strong>Author:</strong> ${author}</p>
+                <p><strong>Category:</strong> ${category}</p>
+                <p><strong>Year:</strong> ${year}</p>
+                <p><strong>Price:</strong> $${price}</p>
+            </div>
+        `;
+    }
+    document.getElementById("books").innerHTML = output;
+})
+.catch(error => {
+    document.getElementById("books").innerHTML = 
+        "<p style='color:red;'>Error loading bookstore.xml</p>";
+    console.error(error);
+});
+</script>
+</body>
+</html>
